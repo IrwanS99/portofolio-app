@@ -1,0 +1,304 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "John Developer",
+            "email": "portfolio@example.com",
+            "email_verified_at": null,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z",
+            "bio": "Full Stack Developer with 5+ years of experience in building modern web applications. Passionate about clean code, user experience, and continuous learning.",
+            "profile_photo": null,
+            "phone": "+1 (555) 123-4567"
+        }
+    ],
+    "social_links": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "platform": "GitHub",
+            "url": "https:\/\/github.com\/johndeveloper",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "platform": "LinkedIn",
+            "url": "https:\/\/linkedin.com\/in\/johndeveloper",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "platform": "Twitter",
+            "url": "https:\/\/twitter.com\/johndeveloper",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 4,
+            "user_id": 1,
+            "platform": "Instagram",
+            "url": "https:\/\/instagram.com\/johndeveloper",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        }
+    ],
+    "skills": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "name": "Laravel",
+            "level": 95,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "name": "PHP",
+            "level": 90,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "name": "JavaScript",
+            "level": 85,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 4,
+            "user_id": 1,
+            "name": "Vue.js",
+            "level": 80,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 5,
+            "user_id": 1,
+            "name": "React",
+            "level": 75,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 6,
+            "user_id": 1,
+            "name": "MySQL",
+            "level": 85,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 7,
+            "user_id": 1,
+            "name": "PostgreSQL",
+            "level": 80,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 8,
+            "user_id": 1,
+            "name": "Docker",
+            "level": 70,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 9,
+            "user_id": 1,
+            "name": "AWS",
+            "level": 65,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 10,
+            "user_id": 1,
+            "name": "Git",
+            "level": 90,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 11,
+            "user_id": 1,
+            "name": "HTML\/CSS",
+            "level": 95,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 12,
+            "user_id": 1,
+            "name": "Tailwind CSS",
+            "level": 90,
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "title": "E-Commerce Platform",
+            "description": "A full-featured e-commerce platform built with Laravel and Vue.js. Features include user authentication, product catalog, shopping cart, payment integration, and admin dashboard.",
+            "technologies": "Laravel, Vue.js, MySQL, Stripe, Tailwind CSS",
+            "demo_url": "https:\/\/ecommerce-demo.com",
+            "repo_url": "https:\/\/github.com\/johndeveloper\/ecommerce",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "title": "Task Management App",
+            "description": "A collaborative task management application with real-time updates, team collaboration features, and project tracking capabilities.",
+            "technologies": "Laravel, Livewire, Alpine.js, PostgreSQL, WebSockets",
+            "demo_url": "https:\/\/taskapp-demo.com",
+            "repo_url": "https:\/\/github.com\/johndeveloper\/taskapp",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "title": "Blog CMS",
+            "description": "A content management system for bloggers with markdown support, SEO optimization, and social media integration.",
+            "technologies": "Laravel, React, MySQL, Redis, Elasticsearch",
+            "demo_url": null,
+            "repo_url": "https:\/\/github.com\/johndeveloper\/blog-cms",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        }
+    ],
+    "project_images": [],
+    "experiences": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "position": "Senior Full Stack Developer",
+            "company": "Tech Solutions Inc.",
+            "start_date": "2022-01-01T00:00:00.000000Z",
+            "end_date": null,
+            "description": "Lead development of web applications using Laravel and Vue.js. Mentor junior developers and collaborate with cross-functional teams to deliver high-quality software solutions.",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "position": "Full Stack Developer",
+            "company": "Digital Agency Co.",
+            "start_date": "2020-03-01T00:00:00.000000Z",
+            "end_date": "2021-12-31T00:00:00.000000Z",
+            "description": "Developed custom web applications for clients using PHP, JavaScript, and various frameworks. Implemented responsive designs and optimized application performance.",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "position": "Junior Web Developer",
+            "company": "StartUp Ventures",
+            "start_date": "2019-06-01T00:00:00.000000Z",
+            "end_date": "2020-02-28T00:00:00.000000Z",
+            "description": "Assisted in building web applications and learned modern development practices. Contributed to both frontend and backend development tasks.",
+            "created_at": "2025-09-30T06:29:13.000000Z",
+            "updated_at": "2025-09-30T06:29:13.000000Z"
+        }
+    ],
+    "educations": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "institution": "University of Technology",
+            "degree": "Bachelor of Science",
+            "field_of_study": "Computer Science",
+            "start_year": 2015,
+            "end_year": 2019,
+            "created_at": "2025-09-30T06:29:50.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "institution": "Tech Bootcamp",
+            "degree": "Full Stack Web Development",
+            "field_of_study": "Web Development",
+            "start_year": 2019,
+            "end_year": 2019,
+            "created_at": "2025-09-30T06:29:50.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z"
+        }
+    ],
+    "certifications": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "name": "AWS Certified Developer",
+            "issuer": "Amazon Web Services",
+            "year": 2023,
+            "certificate_url": "https:\/\/aws.amazon.com\/verification\/12345",
+            "created_at": "2025-09-30T06:29:50.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "name": "Laravel Certified Developer",
+            "issuer": "Laravel",
+            "year": 2022,
+            "certificate_url": "https:\/\/laravel.com\/certification\/12345",
+            "created_at": "2025-09-30T06:29:50.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "name": "Google Analytics Certified",
+            "issuer": "Google",
+            "year": 2021,
+            "certificate_url": null,
+            "created_at": "2025-09-30T06:29:50.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z"
+        }
+    ],
+    "testimonials": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "name": "Sarah Johnson",
+            "role": "Project Manager at Tech Solutions Inc.",
+            "message": "John is an exceptional developer who consistently delivers high-quality work on time. His attention to detail and problem-solving skills make him a valuable team member.",
+            "created_at": "2025-09-30T06:29:50.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "name": "Mike Chen",
+            "role": "CEO at Digital Agency Co.",
+            "message": "Working with John was a pleasure. He transformed our ideas into a beautiful, functional website that exceeded our expectations. Highly recommended!",
+            "created_at": "2025-09-30T06:29:50.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "name": "Emily Davis",
+            "role": "Marketing Director",
+            "message": "John developed our e-commerce platform and it has been running flawlessly. His expertise in Laravel and Vue.js really shows in the final product.",
+            "created_at": "2025-09-30T06:29:50.000000Z",
+            "updated_at": "2025-09-30T06:29:50.000000Z"
+        }
+    ],
+    "contacts": []
+}
